@@ -1,8 +1,6 @@
 import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 
-import type { User } from "./types/user";
-
 import { loginUser } from "./services/userservice";
 
 import { Navbar } from "todolist/components/navbar";
